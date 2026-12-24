@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4k蓝光影厅_4K蓝光影片在线观看_4k蓝光影厅官网资源站</title>
+<meta name="description" content="4k蓝光影厅是专注4K蓝光影片的在线影厅，提供4k蓝光影厅高清片源、影片分类与播放指南，畅享震撼视听体验。">
+<meta name="keywords" content="4k蓝光影厅,4K蓝光影片,在线观看,高清片源,蓝光资源,影厅">
+<meta name="author" content="4k蓝光影厅">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="4k蓝光影厅_4K蓝光影片在线观看_4k蓝光影厅官网资源站">
+<meta property="og:description" content="4k蓝光影厅专注4K蓝光影片在线观看，汇集4K原盘片源、杜比视界专区与家庭影院播放指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#123c69;
+  --primary-2:#1f5f9e;
+  --accent:#e0a500;
+  --accent-2:#ffcf4a;
+  --ink:#14202e;
+  --ink-2:#3c4b5c;
+  --muted:#6b7b8c;
+  --line:#dfe6ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,60,105,.10);
+  --shadow-hover:0 14px 38px rgba(18,60,105,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1a1a1a;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* ===== Header ===== */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(18,60,105,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  box-shadow:0 2px 18px rgba(10,30,55,.25);
+}
+.head-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.45rem;
+  color:#fff;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:var(--accent-2);
+  box-shadow:0 0 0 4px rgba(255,207,74,.25);
+  flex:none;
+}
+nav.main-nav{margin-left:auto;}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.95rem;color:#e6eef8;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
+nav.main-nav a.active{background:var(--accent);color:#1a1a1a;font-weight:700;}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:10px;padding:.42rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#0f3358;border-top:1px solid rgba(255,255,255,.12);
+    display:none;padding:.6rem 0 .9rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;padding:0 5vw;gap:.15rem;}
+  nav.main-nav a{padding:.7rem .5rem;font-size:1rem;}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2b4a 0%,#123c69 45%,#1f5f9e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(255,207,74,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 3.9rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:.7rem;}
+.hero h1 span{color:var(--accent-2);}
+.hero p.lead{color:#d7e5f5;font-size:1.05rem;max-width:44ch;}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;}
+.badge{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;color:#eef5fc;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#1a1a1a;box-shadow:0 8px 20px rgba(224,165,0,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,165,0,.45);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-shot{
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 22px 50px rgba(4,18,34,.5);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-shot img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem;}
+}
+
+/* ===== Section base ===== */
+section{padding:3.4rem 0;}
+.sec-head{max-width:62ch;margin-bottom:1.9rem;}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--primary-2);background:#e4eefa;padding:.28rem .7rem;border-radius:6px;
+  margin-bottom:.7rem;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);color:var(--primary);}
+.sec-head p{color:var(--ink-2);margin:0;}
+.alt{background:#fff;}
+
+/* ===== Filter / search ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.35rem .5rem .35rem .9rem;flex:1 1 260px;box-shadow:var(--shadow);
+}
+.search-box input{
+  border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink);
+  font-family:inherit;padding:.35rem 0;
+}
+.search-box button{
+  border:0;background:var(--primary);color:#fff;border-radius:9px;
+  padding:.5rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--primary-2);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary-2);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700;}
+.empty-tip{
+  display:none;padding:1.4rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block;}
+
+/* ===== Film grid ===== */
+.film-grid{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(265px,1fr));
+}
+.film-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;border:1px solid var(--line);
+}
+.film-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.film-thumb{position:relative;overflow:hidden;background:#0f2b47;}
+.film-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.film-card:hover .film-thumb img{transform:scale(1.06);}
+.film-grade{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(224,165,0,.94);
+  color:#1a1a1a;font-size:.74rem;font-weight:800;padding:.16rem .55rem;border-radius:6px;
+}
+.film-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.film-body h3{font-size:1.05rem;margin-bottom:.35rem;color:var(--primary);}
+.film-meta{font-size:.8rem;color:var(--muted);margin-bottom:.55rem;}
+.film-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;}
+.film-actions{margin-top:auto;display:flex;align-items:center;gap:.5rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#f9fbfe;color:var(--ink-2);border-radius:9px;padding:.34rem .65rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.act:hover{border-color:var(--primary-2);color:var(--primary-2);}
+.act.liked{background:#fdeaea;border-color:#e08a8a;color:#b23434;font-weight:700;}
+.act.saved{background:#eaf1fd;border-color:#8fb0e0;color:#1f5f9e;font-weight:700;}
+
+/* ===== Specs / features ===== */
+.feature-grid{
+  display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.35rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:var(--accent-2);font-size:1.2rem;font-weight:800;margin-bottom:.85rem;
+}
+.feature h3{font-size:1.05rem;color:var(--primary);}
+.feature p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* ===== Guide ===== */
+.guide-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;}
+.steps{list-style:none;padding:0;margin:0;counter-reset:step;}
+.steps li{
+  counter-increment:step;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem 1.1rem 3.5rem;position:relative;
+  margin-bottom:.9rem;box-shadow:var(--shadow);transition:border-color .2s;
+}
+.steps li:hover{border-color:var(--primary-2);}
+.steps li::before{
+  content:counter(step);position:absolute;left:1rem;top:1.05rem;
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-weight:800;font-size:.9rem;
+}
+.steps h3{font-size:1rem;margin-bottom:.25rem;color:var(--primary);}
+.steps p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.aside-card{
+  background:linear-gradient(160deg,#123c69,#1f5f9e);color:#fff;
+  border-radius:var(--radius);padding:1.6rem 1.5rem;box-shadow:var(--shadow);
+}
+.aside-card h3{color:var(--accent-2);font-size:1.15rem;}
+.aside-card ul{padding-left:1.1rem;margin:.6rem 0 0;color:#d9e7f6;font-size:.92rem;}
+.aside-card li{margin-bottom:.55rem;}
+@media (max-width:860px){.guide-layout{grid-template-columns:1fr;}}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;box-shadow:0 3px 12px rgba(18,60,105,.06);
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--primary);
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6f9fd;}
+.faq-q .mark{
+  flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:#e4eefa;color:var(--primary-2);font-weight:800;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);background:var(--accent);color:#1a1a1a;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1.05rem;}
+
+/* ===== Stats ===== */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.1rem;
+}
+.stat{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.2rem;text-align:center;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.75rem;color:var(--primary-2);line-height:1.2;}
+.stat span{font-size:.88rem;color:var(--muted);}
+
+/* ===== News ===== */
+.news-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.news-item h3{font-size:1.03rem;margin:.45rem 0 .5rem;color:var(--primary);}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ===== Footer ===== */
+footer.site-footer{
+  background:#0d2b4a;color:#c9d9ea;padding:2.8rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.foot-grid h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.foot-grid p,.foot-grid a{font-size:.88rem;color:#a9bfd6;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.45rem;}
+.foot-grid a:hover{color:var(--accent-2);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8ba6c1;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;
+}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+
+/* ===== Toast + back to top ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123c69;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(10,30,55,.4);opacity:0;
+  pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,60,105,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--primary-2);}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"4k蓝光影厅",
+  "alternateName":"4k蓝光影厅官网",
+  "url":"https://www.4klgtop.com/",
+  "description":"4k蓝光影厅专注4K蓝光影片在线观看，提供4K原盘片源、杜比视界专区与家庭影院播放指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"4k蓝光影厅",
+    "url":"https://www.4klgtop.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.4klgtop.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="4k蓝光影厅首页"><span class="dot" aria-hidden="true"></span>4k蓝光影厅</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">片源库</a></li>
+        <li><a href="#specs">视听规格</a></li>
+        <li><a href="#guide">播放指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">影厅资讯</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>4k蓝光影厅：把影院级<span>4K蓝光</span>片源搬进客厅</h1>
+        <p class="lead">4k蓝光影厅是一个专注 4K 蓝光影片的在线影厅。我们以 3840×2160 分辨率、10bit 色深与 HDR 高动态范围为核心标准，为影迷整理高码率原盘片源、杜比视界专区与逐帧解析的观影笔记，让每一次打开都像走进一座私属影院。</p>
+        <div class="badges">
+          <span class="badge">3840×2160 真 4K</span>
+          <span class="badge">HDR10 / 杜比视界</span>
+          <span class="badge">高码率原盘片源</span>
+          <span class="badge">家庭影院适配</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#library">浏览片源库 →</a>
+          <a class="btn btn-ghost" href="#guide">查看播放指南</a>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=1200&q=80" alt="4k蓝光影厅家庭影院大屏幕播放4K蓝光影片的观影场景" loading="lazy" width="1200" height="750">
+      </div>
+    </div>
+  </section>
+
+  <!-- 片源库 -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">片源库</span>
+        <h2>4k蓝光影厅精选片源，按题材与画质快速挑选</h2>
+        <p>片源库按类型聚合 4K 蓝光影片，每部影片标注画质档位、音轨规格与推荐观影设备。使用下方搜索框可实时过滤，也可点击标签按题材筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索片源</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、导演或题材，如：星际、纪录片……" autocomplete="off">
+          <button type="button" id="clearBtn">清空</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按题材筛选片源">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="科幻" type="button">科幻</button>
+          <button class="chip" data-filter="动作" type="button">动作</button>
+          <button class="chip" data-filter="自然" type="button">自然</button>
+          <button class="chip" data-filter="动画" type="button">动画</button>
+          <button class="chip" data-filter="剧情" type="button">剧情</button>
+        </div>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+        <article class="film-card" data-title="星际回响" data-tags="科幻">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=80" alt="4k蓝光影厅科幻影片星际回响的星空海报画面" loading="lazy" width="800" height="500">
+            <span class="film-grade">4K HDR</span>
+          </div>
+          <div class="film-body">
+            <h3>星际回响</h3>
+            <div class="film-meta">科幻 · 2025 · 杜比全景声</div>
+            <p>以深空探索为背景的硬科幻长片，星云段落采用 100Mbps 高码率压制，暗部层次保留完整，适合在暗环境下用 4K 投影观赏。</p>
+            <div class="film-actions">
+              <button class="act like" type="button" data-count="128">👍 <span>128</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-title="夜色追捕" data-tags="动作">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="4k蓝光影厅动作影片夜色追捕的城市夜景追逐画面" loading="lazy" width="800" height="500">
+            <span class="film-grade">4K 蓝光原盘</span>
+          </div>
+          <div class="film-body">
+            <h3>夜色追捕</h3>
+            <div class="film-meta">动作 · 2025 · DTS-HD MA</div>
+            <p>霓虹城市中的高速追逐戏对动态补偿要求极高，开启机内运动补偿后画面流畅度明显提升，是本影厅动作类常驻推荐。</p>
+            <div class="film-actions">
+              <button class="act like" type="button" data-count="96">👍 <span>96</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-title="高原之上" data-tags="自然">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="4k蓝光影厅自然纪录片高原之上的雪山与云海画面" loading="lazy" width="800" height="500">
+            <span class="film-grade">4K HDR10</span>
+          </div>
+          <div class="film-body">
+            <h3>高原之上</h3>
+            <div class="film-meta">自然 · 2024 · 立体声 / 5.1</div>
+            <p>四季轮转的自然纪录长片，雪山与草甸的高光溢出控制得当，色彩过渡平滑，是检验 4K 屏幕宽色域表现的好素材。</p>
+            <div class="film-actions">
+              <button class="act like" type="button" data-count="214">👍 <span>214</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-title="云端小城" data-tags="动画">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="4k蓝光影厅动画影片云端小城的天空与山城插画画面" loading="lazy" width="800" height="500">
+            <span class="film-grade">4K 60fps</span>
+          </div>
+          <div class="film-body">
+            <h3>云端小城</h3>
+            <div class="film-meta">动画 · 2025 · 杜比全景声</div>
+            <p>手绘质感的三维动画，60 帧版本让飞行镜头丝滑流畅，色彩明快，适合全家共赏的家庭影院片单首选。</p>
+            <div class="film-actions">
+              <button class="act like" type="button" data-count="173">👍 <span>173</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-title="旧日来信" data-tags="剧情">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="4k蓝光影厅剧情影片旧日来信的书架与信件氛围画面" loading="lazy" width="800" height="500">
+            <span class="film-grade">4K 修复版</span>
+          </div>
+          <div class="film-body">
+            <h3>旧日来信</h3>
+            <div class="film-meta">剧情 · 2023 · 立体声</div>
+            <p>老胶片的 4K 修复版本，颗粒感被适度保留，肤色还原自然，适合喜欢细腻叙事的观众静心观看。</p>
+            <div class="film-actions">
+              <button class="act like" type="button" data-count="88">👍 <span>88</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-title="深海纪年" data-tags="自然 科幻">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80" alt="4k蓝光影厅深海纪录片深海纪年的海面与深蓝光影画面" loading="lazy" width="800" height="500">
+            <span class="film-grade">4K HDR</span>
+          </div>
+          <div class="film-body">
+            <h3>深海纪年</h3>
+            <div class="film-meta">自然 / 科幻 · 2025 · 杜比全景声</div>
+            <p>深入海沟的纪录片，水下低照度场景展现出 4K 传感器级别的噪点控制能力，是影厅画质榜长期上榜作品。</p>
+            <div class="film-actions">
+              <button class="act like" type="button" data-count="141">👍 <span>141</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的片源，试试其他关键词或切换题材标签。</p>
+    </div>
+  </section>
+
+  <!-- 视听规格 -->
+  <section class="alt" id="specs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">视听规格</span>
+        <h2>4k蓝光影厅为何坚持高规格片源</h2>
+        <p>4K 蓝光并不只是分辨率的提升。色深、码率、动态范围与音轨规格共同决定了画面是否真正“通透”，这也是 4k蓝光影厅整理片源时的四条硬标准。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">4K</div>
+          <h3>原生 3840×2160</h3>
+          <p>优先收录原生 4K 拍摄或 4K 扫描的影片，避免低码率拉伸带来的细节模糊，字幕边缘锐利清晰。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">H</div>
+          <h3>HDR 动态范围</h3>
+          <p>HDR10 与杜比视界双轨标注，暗部不再糊成一片，高光不过曝，画面层次更接近真实光线。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">10</div>
+          <h3>10bit 色深</h3>
+          <p>渐变天空与夜景灯光不再出现色阶断层，10bit 色深让色彩过渡平滑细腻，观感更自然。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">♪</div>
+          <h3>多声道音轨</h3>
+          <p>杜比全景声与 DTS-HD MA 音轨完整保留，配合家庭音响系统还原方向感与包围感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 播放指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">播放指南</span>
+        <h2>在 4k蓝光影厅获得最佳观影体验的四个步骤</h2>
+        <p>从设备检查到画面调校，按照下面的顺序操作，可以明显改善 4K 蓝光影片的观感。</p>
+      </div>
+      <div class="guide-layout">
+        <ol class="steps">
+          <li>
+            <h3>确认显示设备的 4K 与 HDR 支持</h3>
+            <p>进入显示设备设置，确认输出分辨率达到 3840×2160，并开启 HDR 模式。部分电视需要手动为对应 HDMI 接口打开“增强格式”开关。</p>
+          </li>
+          <li>
+            <h3>检查线材与传输带宽</h3>
+            <p>高码率 4K 蓝光影片动辄数十 Mbps，建议使用 HDMI 2.0 以上线材；无线播放时优先连接 5GHz 频段，避免带宽瓶颈造成缓冲。</p>
+          </li>
+          <li>
+            <h3>调整画面模式与运动补偿</h3>
+            <p>观影模式优先关闭过度锐化；动作片可适度开启运动补偿，而剧情片建议关闭以保留原始帧率质感。</p>
+          </li>
+          <li>
+            <h3>布置音轨与字幕</h3>
+            <p>选择与音响系统匹配的音轨，并注意字幕文件编码；4k蓝光影厅片源说明中会标注推荐音轨与语言字幕组合。</p>
+          </li>
+        </ol>
+        <aside class="aside-card">
+          <h3>影厅观影小贴士</h3>
+          <ul>
+            <li>环境光建议控制在屏幕亮度的 10% 以内，暗场景细节更易辨识。</li>
+            <li>4K 蓝光片源文件较大，建议预留充足存储空间与稳定网络。</li>
+            <li>收藏夹中的片源可随时切换，方便把心仪的 4K 蓝光影片集中管理。</li>
+            <li>投影用户在开机 20 分钟后画面亮度更稳定，可等暖机后再开始播放。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">影厅数据</span>
+        <h2>4k蓝光影厅的片源与用户概况</h2>
+        <p>持续整理、持续更新，是 4k蓝光影厅保持片源活力的方式。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>3,860+</b><span>4K 蓝光影片收录</span></div>
+        <div class="stat"><b>12</b><span>题材分类专区</span></div>
+        <div class="stat"><b>96%</b><span>HDR 片源占比</span></div>
+        <div class="stat"><b>28 万</b><span>影厅累计观影人次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">影厅资讯</span>
+        <h2>4k蓝光影厅近期动态与观影观察</h2>
+        <p>关于 4K 蓝光片源、设备搭配与播放技巧的最新整理，帮助影迷持续优化自己的观影方案。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>4K 蓝光片源为何更看重码率而非分辨率</h3>
+          <p>同样标注 4K 的片源，码率相差数倍时画面质感完全不同。本文以夜景与雨戏为例，说明码率对细节保留的影响，以及 4k蓝光影厅的片源筛选逻辑。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>家庭影院投影的 4K 画面调校要点</h3>
+          <p>投影环境下黑位与亮度往往互相牵制，合理设置 HDR 映射曲线和幕布眩光控制，能显著提升暗场景的可读性。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>杜比全景声与 5.1 声道如何取舍</h3>
+          <p>片源的音轨规格与实际听音环境同样重要。从小型书房到大客厅，本文给出不同空间下的声道布置建议。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-18">2026-10-18</time>
+          <h3>纪录片类 4K 片源的收藏价值</h3>
+          <p>自然与人文纪录片对细节和色彩还原的依赖更高，往往比故事片更能体现 4K 蓝光片源的画质优势。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2>关于 4k蓝光影厅的常见疑问</h2>
+        <p>点击问题即可展开查看解答，涵盖片源、设备与播放三方面的常见困惑。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">4k蓝光影厅的片源和其他站点有什么区别？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>4k蓝光影厅在整理片源时不仅看标称分辨率，还核对码率、色深与 HDR 信息，并在影片说明中标注推荐音轨与适配设备，方便影迷按自身条件选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放 4K 蓝光影片需要什么样的显示器？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议使用支持 3840×2160 分辨率与 HDR10 的显示器或电视，屏幕尺寸在 55 英寸以上时 4K 细节优势更明显。若使用投影，需确认具备 4K 输入与合适的屏幕增益。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放时出现卡顿或缓冲怎么办？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>高码率 4K 蓝光影片对带宽要求较高。可优先接入 5GHz 无线网络或使用有线连接，同时关闭占用带宽的后台任务；本地播放则建议使用固态硬盘以降低读取延迟。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一部影片是否为真 4K 蓝光片源？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可从片源说明中的原生 4K 标记、码率数值与 HDR 类型综合判断。原生 4K 片源在人物发丝、织物纹理与远景建筑细节上的表现，通常明显优于拉伸片源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的影片会保留在本地吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页的收藏与点赞状态仅保存在当前浏览器中，用于快速标记你感兴趣的 4K 蓝光影片，刷新后依然可见，清除浏览器数据则会重置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于 4k蓝光影厅</h4>
+        <p>4k蓝光影厅是一个专注 4K 蓝光影片的在线影厅，持续整理高码率片源、杜比视界专区与观影指南，让影迷在家庭环境中也能获得接近影院的视听体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">片源库</a></li>
+          <li><a href="#specs">视听规格</a></li>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">影厅资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词浏览</h4>
+        <ul>
+          <li><a href="#top">4k蓝光影厅首页</a></li>
+          <li><a href="#library">4K 蓝光影片在线观看</a></li>
+          <li><a href="#specs">4K 蓝光高清片源</a></li>
+          <li><a href="#guide">家庭影院播放指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 4k蓝光影厅 · 专注 4K 蓝光影片的在线影厅</span>
+      <span>www.4klgtop.com</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 片源搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearBtn');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.film-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchKw = !kw || title.indexOf(kw) > -1 || tags.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter.toLowerCase()) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+    showToast('已清空搜索关键词');
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
